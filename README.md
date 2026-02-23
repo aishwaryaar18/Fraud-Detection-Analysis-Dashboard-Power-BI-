@@ -1,3 +1,6 @@
+<img width="1322" height="747" alt="image" src="https://github.com/user-attachments/assets/b5017fcb-c9bd-4c5f-a9c0-f6bd049fec2a" />
+
+
 # Fraud Detection Analysis Dashboard
 
 ##  Overview
